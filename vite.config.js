@@ -1,5 +1,11 @@
 import vue from '@vitejs/plugin-vue'
+import { defineConfig } from 'vite'
 
-export default {
-  plugins: [vue()]
-}
+export default defineConfig({
+  plugins: [vue()],
+  resolve: {
+    alias: {
+      vue: 'vue/dist/vue.esm-bundler.js'   // <-- clave
+    }
+  }
+})
